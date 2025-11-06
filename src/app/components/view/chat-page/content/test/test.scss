@@ -1,0 +1,58 @@
+.test-controls {
+  margin: 20px 0;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+
+  h3 {
+    margin: 0 0 12px 0;
+    color: #495057;
+    font-size: 16px;
+  }
+
+  .button-group {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .test-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+
+    &.user-btn {
+      background: #667eea;
+      color: white;
+
+      &:hover {
+        background: #5a6fd8;
+        transform: translateY(-1px);
+      }
+    }
+
+    &.ai-btn {
+      background: #28a745;
+      color: white;
+
+      &:hover {
+        background: #218838;
+        transform: translateY(-1px);
+      }
+    }
+
+    &.clear-btn {
+      background: #dc3545;
+      color: white;
+
+      &:hover {
+        background: #c82333;
+        transform: translateY(-1px);
+      }
+    }
+  }
+}

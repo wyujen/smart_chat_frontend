@@ -1,0 +1,118 @@
+.tool-bar{
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 16px 0px 8px;
+  box-sizing: border-box;
+  .logo{
+    font-weight: bold;
+  }
+  .user-icon{
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #5a6fd8;
+  }
+}
+.page-content{
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 16px;
+  background: #EAEDF1;
+}
+
+.page-container{
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  padding: 28px 0px 24px 0px;
+  box-sizing: border-box;
+  height: calc(100vh - 32px);
+  position: relative;
+}
+
+
+.chat-output-content {
+  height: calc(100vh - 192px);
+  // min-height: 400px;
+  overflow-y: auto;
+  padding: 16px;
+  margin-bottom: 32px;
+
+  /* 自定義滾動條 */
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+
+    &:hover {
+      background: #a8a8a8;
+    }
+  }
+}
+.chat-input-content{
+  position: absolute;
+  width: 100%;
+  bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.chat-input{
+  width: 100%;
+}
+.arrow-down-btn{
+  // position: fixed;
+  // position: absolute;
+  // z-index: 1;
+  // bottom: 104px;
+  margin-bottom: 16px;
+  right: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: #474747;
+  cursor: pointer;
+  border: none;
+  svg{
+    fill: white;
+  }
+
+}
+
+/* 回到底部按鈕樣式 */
+// button[type="button"] {
+//   position: fixed;
+//   bottom: 100px;
+//   right: 20px;
+//   background: #667eea;
+//   color: white;
+//   border: none;
+//   border-radius: 20px;
+//   padding: 8px 16px;
+//   cursor: pointer;
+//   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+//   transition: all 0.3s ease;
+
+//   &:hover {
+//     background: #5a6fd8;
+//     transform: translateY(-2px);
+//     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+//   }
+// }
+

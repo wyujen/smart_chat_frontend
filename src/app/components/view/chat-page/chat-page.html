@@ -1,0 +1,58 @@
+<!-- <div class="tool-bar">
+  <div class="logo">SMART POLES</div>
+  <div class="user-icon"></div>
+</div> -->
+<div class="page-content">
+  <div class="page-container">
+    <div class="chat-output-content" #chatView>
+      <div #chatContent>
+        @for (msg of this.messageS.messageListSignal(); track msg.id) {
+        @if (msg.isUserMessage) {
+        <app-chat-user-message [message]="msg"></app-chat-user-message>
+        } @else {
+        <app-chat-ai-message [message]="msg"></app-chat-ai-message>
+        }
+        }
+        @if (this.messageS.loadingMessage() && this.messageS.isLoading()) {
+        <app-chat-ai-message [message]="this.messageS.loadingMessage()"></app-chat-ai-message>
+
+        }
+
+      </div>
+    </div>
+    <div class="chat-input-content">
+      @if (showJumpBtn()) {
+    <button class="arrow-down-btn" type="button" (click)="setScrollToBottom()">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M11 4V16.175L5.4 10.575L4 12L12 20L20 12L18.6 10.575L13 16.175V4H11Z" fill=""/>
+      </svg>
+
+    </button>
+      }
+      <app-chat-input class="chat-input" [isDisable]="this.messageS.isLoading()" (sendMessage)="onSendMessage($event)">
+      </app-chat-input>
+    </div>
+  </div>
+</div>
+
+<!-- <h1>//////////開發用//////////////</h1>
+<app-test></app-test> -->
+
+<!-- <div>
+
+
+
+  
+  <div>
+    <button (click)="sse()">SSE</button>
+  </div>
+  變數Msg:
+  <div>
+    {{sseMsg}}
+  </div>
+
+  Signal Msg:
+  <div>
+    {{msgWS()}}
+  </div>
+</div> -->
